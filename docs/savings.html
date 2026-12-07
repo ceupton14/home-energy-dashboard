@@ -163,17 +163,17 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
   </div>
   <div class="card teal">
     <div class="card-label">New World Cost (total)</div>
-    <div class="card-value">£2,346.83</div>
+    <div class="card-value">£2,349.50</div>
     <div class="card-sub">Octopus bill − export earnings</div>
   </div>
   <div class="card green">
     <div class="card-label">Total Saved</div>
-    <div class="card-value">£8,196.38</div>
+    <div class="card-value">£8,193.71</div>
     <div class="card-sub">over 30 months · ahead</div>
   </div>
   <div class="card green">
     <div class="card-label">Monthly Average</div>
-    <div class="card-value">£273.21</div>
+    <div class="card-value">£273.12</div>
     <div class="card-sub">best: 2024-07 (£357.54)</div>
   </div>
 </div>
@@ -255,11 +255,11 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
   <td class="num">£170.72 *</td>
   <td class="num">£89.69</td>
   <td class="num"><strong>£352.92</strong></td>
-  <td class="num">£103.71</td>
+  <td class="num">£106.37</td>
   <td class="num">−£3.40</td>
-  <td class="num"><strong>£100.31</strong></td>
-  <td class="num pos"><strong>£252.61</strong></td>
-  <td class="num pos">£8,196.37</td>
+  <td class="num"><strong>£102.98</strong></td>
+  <td class="num pos"><strong>£249.94</strong></td>
+  <td class="num pos">£8,193.71</td>
 </tr><tr>
   <td>2026-11</td>
   <td class="num">£92.51 *</td>
@@ -585,7 +585,7 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
     <p style="color:var(--muted);font-size:.75rem;margin-top:.75rem">* Price estimated from last ONS published value (23 months). Prices refresh automatically each morning.</p>
   </div>
 </div>
-<footer>Upton Home Energy Hub · Updated 7 Dec 2026 at 17:11</footer>
+<footer>Upton Home Energy Hub · Updated 7 Dec 2026 at 22:12</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 
 <script>
@@ -683,7 +683,7 @@ function mkChart(id,cfg){
     type:'bar',
     data:{labels,datasets:[
       {label:'Old World (oil+petrol+electricity)',data:[357.54, 349.43, 336.65, 343.78, 341.68, 345.37, 351.24, 349.64, 351.24, 348.78, 349.31, 348.78, 343.95, 343.95, 343.41, 359.2, 358.58, 359.2, 363.1, 361.26, 363.1, 352.35, 352.92, 352.35, 352.92, 352.92, 352.35, 352.92, 352.35, 352.92],backgroundColor:RED+'bb'},
-      {label:'New World (actual bill−export)',data:[0.0, 0.0, 18.74, 99.38, 185.43, 225.26, 310.66, 200.75, 113.73, 32.84, 0.0, 0.0, 0.0, 0.0, 9.98, 52.53, 10.51, 16.38, 25.52, 391.46, 343.39, 0.0, 151.24, 0.0, 0.0, 0.0, 5.21, 10.66, 42.85, 100.31],backgroundColor:TEAL+'bb'},
+      {label:'New World (actual bill−export)',data:[0.0, 0.0, 18.74, 99.38, 185.43, 225.26, 310.66, 200.75, 113.73, 32.84, 0.0, 0.0, 0.0, 0.0, 9.98, 52.53, 10.51, 16.38, 25.52, 391.46, 343.39, 0.0, 151.24, 0.0, 0.0, 0.0, 5.21, 10.66, 42.85, 102.98],backgroundColor:TEAL+'bb'},
     ]},
     options:barOpts(false)
   });
@@ -691,8 +691,8 @@ function mkChart(id,cfg){
   new Chart(document.getElementById('savCumul'),{
     type:'bar',
     data:{labels,datasets:[
-      {label:'Monthly Saving',data:[357.54, 349.43, 317.91, 244.41, 156.25, 120.11, 40.57, 148.89, 237.5, 315.94, 349.31, 348.78, 343.95, 343.95, 333.44, 306.67, 348.07, 342.82, 337.59, -30.21, 19.72, 352.35, 201.69, 352.35, 352.92, 352.92, 347.14, 342.26, 309.5, 252.61],backgroundColor:GREEN+'55',yAxisID:'y'},
-      {label:'Cumulative Saving',data:[357.54, 706.97, 1024.88, 1269.28, 1425.53, 1545.64, 1586.22, 1735.1, 1972.61, 2288.55, 2637.86, 2986.64, 3330.59, 3674.53, 4007.97, 4314.63, 4662.71, 5005.53, 5343.12, 5312.91, 5332.63, 5684.98, 5886.66, 6239.01, 6591.94, 6944.86, 7292.0, 7634.27, 7943.76, 8196.37],type:'line',borderColor:GREEN,
+      {label:'Monthly Saving',data:[357.54, 349.43, 317.91, 244.41, 156.25, 120.11, 40.57, 148.89, 237.5, 315.94, 349.31, 348.78, 343.95, 343.95, 333.44, 306.67, 348.07, 342.82, 337.59, -30.21, 19.72, 352.35, 201.69, 352.35, 352.92, 352.92, 347.14, 342.26, 309.5, 249.94],backgroundColor:GREEN+'55',yAxisID:'y'},
+      {label:'Cumulative Saving',data:[357.54, 706.97, 1024.88, 1269.28, 1425.53, 1545.64, 1586.22, 1735.1, 1972.61, 2288.55, 2637.86, 2986.64, 3330.59, 3674.53, 4007.97, 4314.63, 4662.71, 5005.53, 5343.12, 5312.91, 5332.63, 5684.98, 5886.66, 6239.01, 6591.94, 6944.86, 7292.0, 7634.27, 7943.76, 8193.71],type:'line',borderColor:GREEN,
        backgroundColor:GREEN+'22',fill:false,tension:.3,pointRadius:3,yAxisID:'y1'},
     ]},
     options:{responsive:true,maintainAspectRatio:false,

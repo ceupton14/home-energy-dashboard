@@ -209,12 +209,12 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
   </div>
   <div class="card blue">
     <div class="card-label">Grid Charge Cost</div>
-    <div class="card-value">£750.94</div>
+    <div class="card-value">£750.95</div>
     <div class="card-sub">kWh bought at 6.67p off-peak for battery</div>
   </div>
   <div class="card green">
     <div class="card-label">Net Arbitrage Value</div>
-    <div class="card-value">£2,486.79</div>
+    <div class="card-value">£2,486.78</div>
     <div class="card-sub">value of discharge − cost to charge from grid</div>
   </div>
 </div>
@@ -378,14 +378,14 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
   <td class="num">28.3</td>
   <td class="num">-15.8</td>
   <td class="num">100%</td>
-  <td class="num">154.7</td>
+  <td class="num">154.9</td>
   <td class="num">147.4</td>
 </tr></tbody>
       </table>
     </div>
   </div>
 </div>
-<footer>Upton Home Energy Hub · Updated 7 Dec 2026 at 17:11</footer>
+<footer>Upton Home Energy Hub · Updated 7 Dec 2026 at 22:12</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 
 <script>
@@ -602,7 +602,7 @@ function drawHeatmap(containerId, dataObj, colorHex) {
   mkChart('solBatt',{
     type:'bar',
     data:{labels,datasets:[
-      {label:'Charged',data:[480.7, 728.5, 769.6, 752.4, 598.4, 681.2, 454.4, 440.2, 563.6, 542.7, 433.1, 347.6, 390.3, 447.1, 303.5, 563.4, 695.4, 154.7],backgroundColor:PURPLE+'99'},
+      {label:'Charged',data:[480.7, 728.5, 769.6, 752.4, 598.4, 681.2, 454.4, 440.2, 563.6, 542.7, 433.1, 347.6, 390.3, 447.1, 303.5, 563.4, 695.4, 154.9],backgroundColor:PURPLE+'99'},
       {label:'Discharged',data:[513.4, 752.5, 661.0, 725.7, 574.9, 650.5, 414.6, 393.1, 519.3, 499.8, 402.8, 314.8, 353.4, 408.0, 266.6, 539.0, 650.2, 147.4],backgroundColor:BLUE+'99'},
     ]},
     options:barOpts(false)
@@ -612,12 +612,12 @@ function drawHeatmap(containerId, dataObj, colorHex) {
     type:'bar',
     data:{labels:["Jul '25", "Aug '25", "Sep '25", "Oct '25", "Nov '25", "Dec '25", "Jan '26", "Feb '26", "Mar '26", "Apr '26", "May '26", "Jun '26", "Jul '26", "Aug '26", "Sep '26", "Oct '26", "Nov '26", "Dec '26"],datasets:[
       {label:'Discharge Value (avoided 28.09p on-peak)',data:[89.91, 103.28, 119.4, 144.43, 104.47, 123.13, 104.39, 109.79, 145.0, 138.97, 111.36, 86.73, 98.02, 113.51, 72.77, 118.54, 149.56, 33.46],backgroundColor:GREEN+'cc'},
-      {label:'Grid Charge Cost (6.67p off-peak)',data:[16.4, 39.0, 38.06, 43.48, 36.94, 44.38, 29.13, 25.59, 25.8, 23.02, 20.12, 16.52, 6.71, 8.41, 2.69, 30.79, 44.89, 10.24],backgroundColor:PURPLE+'99'},
+      {label:'Grid Charge Cost (6.67p off-peak)',data:[16.4, 39.0, 38.06, 43.48, 36.94, 44.38, 29.13, 25.59, 25.8, 23.02, 20.12, 16.52, 6.71, 8.41, 2.69, 30.79, 44.89, 10.25],backgroundColor:PURPLE+'99'},
     ]},
     options:barOpts(false)
   });
   
-  drawSankey('solSankey', [{"from": "Solar", "to": "Home", "flow": 11.4}, {"from": "Solar", "to": "Battery", "flow": 1.1}, {"from": "Grid Import", "to": "Home", "flow": 194.9}, {"from": "Grid Import", "to": "Battery", "flow": 153.6}, {"from": "Battery", "to": "Home", "flow": 119.1}, {"from": "Battery", "to": "Grid Export", "flow": 28.3}], {"Solar": "#f59e0b", "Battery": "#a855f7", "Home": "#00d4aa", "Grid Import": "#3b82f6", "Grid Export": "#22c55e"});
+  drawSankey('solSankey', [{"from": "Solar", "to": "Home", "flow": 11.4}, {"from": "Solar", "to": "Battery", "flow": 1.1}, {"from": "Grid Import", "to": "Home", "flow": 205.5}, {"from": "Grid Import", "to": "Battery", "flow": 153.8}, {"from": "Battery", "to": "Home", "flow": 119.1}, {"from": "Battery", "to": "Grid Export", "flow": 28.3}], {"Solar": "#f59e0b", "Battery": "#a855f7", "Home": "#00d4aa", "Grid Import": "#3b82f6", "Grid Export": "#22c55e"});
 })();
 </script>
 </body>

@@ -170,9 +170,9 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
   </div>
   <div class="card red">
     <div class="card-label">Total Grid Import</div>
-    <div class="card-value">28,902</div>
+    <div class="card-value">28,926</div>
     <div class="card-sub">kWh · £1,890.50 spend</div>
-    <div class="card-trend up">↓ 58% vs prev month</div>
+    <div class="card-trend up">↓ 57% vs prev month</div>
   </div>
   <div class="card blue">
     <div class="card-label">EV Charging (all-time)</div>
@@ -200,7 +200,7 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
             stroke="#a855f7" stroke-width="2" fill="none"
             stroke-dasharray="6 4" stroke-dashoffset="0"
             opacity="1"
-            style="animation:dash-flow 2.0s linear infinite"/>
+            style="animation:dash-flow 1.9s linear infinite"/>
       <!-- Battery → Home -->
       <path d="M108,150 L222,150"
             stroke="#a855f7" stroke-width="2.5" fill="none"
@@ -212,7 +212,7 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
             stroke="#3b82f6" stroke-width="2.5" fill="none"
             stroke-dasharray="8 4" stroke-dashoffset="0"
             opacity="1"
-            style="animation:dash-flow 0.6s linear infinite"/>
+            style="animation:dash-flow 0.5s linear infinite"/>
       <!-- Solar → Grid (export) -->
       <path d="M276,54 Q372,96 392,122"
             stroke="#00d4aa" stroke-width="2" fill="none"
@@ -236,7 +236,7 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
         <text text-anchor="middle" y="-4" fill="#a855f7" font-size="10" font-weight="700"
               font-family="'Inter',system-ui,sans-serif" letter-spacing="0.5">BATT</text>
         <text text-anchor="middle" y="8" fill="#a855f7" font-size="9"
-              font-family="'Inter',system-ui,sans-serif">296 kWh</text>
+              font-family="'Inter',system-ui,sans-serif">305 kWh</text>
         <text text-anchor="middle" y="46" fill="#a855f7" font-size="9"
               font-family="'Inter',system-ui,sans-serif" opacity="0.6">discharged</text>
       </g>
@@ -246,7 +246,7 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
         <text text-anchor="middle" y="-4" fill="#00d4aa" font-size="10" font-weight="700"
               font-family="'Inter',system-ui,sans-serif" letter-spacing="0.5">HOME</text>
         <text text-anchor="middle" y="8" fill="#00d4aa" font-size="9"
-              font-family="'Inter',system-ui,sans-serif">682 kWh</text>
+              font-family="'Inter',system-ui,sans-serif">691 kWh</text>
         <text text-anchor="middle" y="46" fill="#00d4aa" font-size="9"
               font-family="'Inter',system-ui,sans-serif" opacity="0.6">consumed</text>
       </g>
@@ -256,25 +256,25 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
         <text text-anchor="middle" y="-4" fill="#3b82f6" font-size="10" font-weight="700"
               font-family="'Inter',system-ui,sans-serif" letter-spacing="0.5">GRID</text>
         <text text-anchor="middle" y="8" fill="#3b82f6" font-size="9"
-              font-family="'Inter',system-ui,sans-serif">729 kWh in</text>
+              font-family="'Inter',system-ui,sans-serif">753 kWh in</text>
         <text text-anchor="middle" y="46" fill="#00d4aa" font-size="9"
-              font-family="'Inter',system-ui,sans-serif">58 kWh out</text>
+              font-family="'Inter',system-ui,sans-serif">63 kWh out</text>
       </g>
     </svg>
   </div>
 </div>
   
-<p class="section-title">This Month So Far — 2026-12 (day 14 of 31)</p>
+<p class="section-title">This Month So Far — 2026-12 (day 15 of 31)</p>
 <div class="cards">
   <div class="card yellow">
     <div class="card-label">Solar So Far</div>
     <div class="card-value">29</div>
-    <div class="card-sub">kWh · on track for 64 kWh · last yr 165 kWh</div>
+    <div class="card-sub">kWh · on track for 60 kWh · last yr 165 kWh</div>
   </div>
   <div class="card red">
     <div class="card-label">Grid Import So Far</div>
-    <div class="card-value">729</div>
-    <div class="card-sub">kWh · projecting 1,614 kWh total</div>
+    <div class="card-value">753</div>
+    <div class="card-sub">kWh · projecting 1,557 kWh total</div>
   </div>
   <div class="card green">
     <div class="card-label">Grid Spend So Far</div>
@@ -490,17 +490,17 @@ footer{text-align:center;color:var(--muted);font-size:.75rem;
 </tr><tr>
   <td>2026-12</td>
   <td class="num">29.0</td>
-  <td class="num">729.0</td>
-  <td class="num">58.3</td>
-  <td class="num">313.7</td>
-  <td class="num">295.5</td>
+  <td class="num">753.4</td>
+  <td class="num">62.7</td>
+  <td class="num">334.2</td>
+  <td class="num">305.3</td>
   <td class="num">100%</td>
 </tr></tbody>
       </table>
     </div>
   </div>
 </div>
-<footer>Upton Home Energy Hub · Updated 14 Dec 2026 at 22:53</footer>
+<footer>Upton Home Energy Hub · Updated 15 Dec 2026 at 05:45</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 
 <script>
@@ -597,8 +597,8 @@ function mkChart(id,cfg){
     type:'bar',
     data:{labels,datasets:[
       {label:'Solar Generated',data:[92.5, 175.3, 415.9, 690.4, 813.7, 816.6, 981.9, 753.1, 464.8, 290.3, 116.0, 29.0],backgroundColor:YELLOW+'cc',stack:'a'},
-      {label:'Battery Discharged',data:[414.6, 393.1, 519.3, 499.8, 402.8, 314.8, 353.4, 408.0, 266.6, 539.0, 650.2, 295.5],backgroundColor:PURPLE+'cc',stack:'a'},
-      {label:'Grid Import',data:[1915.7, 1353.3, 1177.7, 845.9, 661.1, 513.1, 361.4, 516.0, 410.2, 1068.1, 1738.4, 729.0],backgroundColor:RED+'aa',stack:'b'},
+      {label:'Battery Discharged',data:[414.6, 393.1, 519.3, 499.8, 402.8, 314.8, 353.4, 408.0, 266.6, 539.0, 650.2, 305.3],backgroundColor:PURPLE+'cc',stack:'a'},
+      {label:'Grid Import',data:[1915.7, 1353.3, 1177.7, 845.9, 661.1, 513.1, 361.4, 516.0, 410.2, 1068.1, 1738.4, 753.4],backgroundColor:RED+'aa',stack:'b'},
     ]},
     options:barOpts(true)
   });
@@ -616,8 +616,8 @@ function mkChart(id,cfg){
   mkChart('ovBalance',{
     type:'bar',
     data:{labels,datasets:[
-      {label:'Grid Import',data:[1915.7, 1353.3, 1177.7, 845.9, 661.1, 513.1, 361.4, 516.0, 410.2, 1068.1, 1738.4, 729.0],backgroundColor:RED+'aa'},
-      {label:'Grid Export',data:[43.7, 3.5, 15.2, 152.1, 246.6, 363.3, 317.1, 168.3, 20.6, 127.0, 118.3, 58.3],backgroundColor:TEAL+'aa'},
+      {label:'Grid Import',data:[1915.7, 1353.3, 1177.7, 845.9, 661.1, 513.1, 361.4, 516.0, 410.2, 1068.1, 1738.4, 753.4],backgroundColor:RED+'aa'},
+      {label:'Grid Export',data:[43.7, 3.5, 15.2, 152.1, 246.6, 363.3, 317.1, 168.3, 20.6, 127.0, 118.3, 62.7],backgroundColor:TEAL+'aa'},
     ]},
     options:barOpts(false)
   });
